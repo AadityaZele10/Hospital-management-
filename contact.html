@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact Us | CarePlus Health</title>
+    <meta name="description" content="Contact CarePlus Health for appointments, questions, and records. Call, email, or visit our Springfield clinic." />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="CarePlus Health home">
+          <img src="assets/img/logo.svg" alt="CarePlus Health" width="36" height="36" />
+          <span class="brand-text">CarePlus Health</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" role="navigation" aria-label="Primary">
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Our Team</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a class="accent" href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › Contact</nav>
+        <h1 class="mt-0">Contact us</h1>
+        <p>We’re here to help with appointments, records, and insurance questions.</p>
+      </div>
+    </header>
+
+    <main id="main" class="content">
+      <div class="container">
+        <div class="grid grid-2">
+          <section class="card">
+            <img class="thumb" src="img2/benyamin-bohlouli-e7MJLM5VGjY-unsplash.jpg" alt="Clinic reception and contact details" loading="lazy" />
+            <h2 class="mt-0">Clinic information</h2>
+            <p><strong>Address:</strong> Navale Brg,Narhe,Pune,Maharastra 411041</p>
+            <p><strong>Phone:</strong> <a class="link" href="tel:+15551239876">+91 724-986-8942</a></p>
+            <p><strong>Email:</strong> <a class="link" href="mailto:hello@careplus-health.example">hello@careplus-health.example</a></p>
+            <p><strong>Fax:</strong> +91 724-986-8942</p>
+          </section>
+          <section class="card">
+            <img class="thumb" src="img2/rubaitul-azad-qK8TuZ7T9N4-unsplash.jpg" alt="Directions and parking" loading="lazy" />
+            <h2 class="mt-0">Directions and parking</h2>
+            <p>We’re located downtown near the Transit Center. Free parking is available in the attached garage.</p>
+            <p><a class="btn btn-ghost" target="_blank" href="https://www.google.com/maps">Open in Google Maps</a></p>
+          </section>
+        </div>
+
+        <section class="card mt-24">
+          <h2 class="mt-0">Contact form</h2>
+          <div id="contact-form-status" class="sr-only" aria-live="polite"></div>
+          <form data-form="contact" novalidate>
+            <div class="field-row">
+              <div class="field">
+                <label for="c_name">Name</label>
+                <input id="c_name" name="name" autocomplete="name" required />
+                <div class="error" data-error-for="name"></div>
+              </div>
+              <div class="field">
+                <label for="c_phone">Phone number</label>
+                <input id="c_phone" name="phone" type="tel" autocomplete="tel" required />
+                <div class="error" data-error-for="phone"></div>
+              </div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="c_age">Age</label>
+                <input id="c_age" name="age" type="number" inputmode="numeric" min="0" max="120" required />
+                <div class="error" data-error-for="age"></div>
+              </div>
+              <div class="field">
+                <label for="c_gender">Gender</label>
+                <select id="c_gender" name="gender" required>
+                  <option value="">Select</option>
+                  <option>Female</option>
+                  <option>Male</option>
+                  <option>Non-binary</option>
+                  <option>Prefer not to say</option>
+                </select>
+                <div class="error" data-error-for="gender"></div>
+              </div>
+            </div>
+            <div class="field">
+              <label for="c_disease">Disease/Concern</label>
+              <textarea id="c_disease" name="disease" rows="3" required></textarea>
+              <div class="error" data-error-for="disease"></div>
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label for="c_date">Preferred date</label>
+                <input id="c_date" name="preferredDate" type="date" required />
+                <div class="error" data-error-for="preferredDate"></div>
+              </div>
+              <div class="field">
+                <label for="c_time">Preferred time</label>
+                <input id="c_time" name="preferredTime" type="time" required />
+                <div class="error" data-error-for="preferredTime"></div>
+              </div>
+            </div>
+            <div>
+              <button class="btn btn-primary" type="submit">Send request</button>
+            </div>
+          </form>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <section aria-labelledby="footer-about">
+          <h3 id="footer-about" class="footer-title">CarePlus Health</h3>
+          <p>Navale Brg,Narhe,Pune,Maharastra 411041</p>
+          <p><a class="link" href="tel:+91 7249868942">+91 7249868942</a></p>
+          <p><a class="link" href="mailto:hello@careplus-health.example">hello@careplus-health.example</a></p>
+        </section>
+        <nav aria-labelledby="footer-nav" class="footer-nav">
+          <h3 id="footer-nav" class="footer-title">Navigation</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Our Team</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="insurance.html">Insurance</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-hours">
+          <h3 id="footer-hours" class="footer-title">Hours</h3>
+          <p>Mon–Fri: 8:00 AM – 6:00 PM</p>
+          <p>Sat: 9:00 AM – 2:00 PM</p>
+          <p>Sun: Closed</p>
+        </section>
+      </div>
+      <div class="container footer-bottom">
+        <p class="small">© <span id="year"></span> CarePlus Health. All rights reserved.</p>
+        <p class="small"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+  </html>
+
+

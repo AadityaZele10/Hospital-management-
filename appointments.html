@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Request an Appointment | CarePlus Health</title>
+    <meta name="description" content="Request a clinic or telehealth appointment with CarePlus Health. Same-day availability for urgent needs." />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header" role="banner">
+      <div class="container header-inner">
+        <a href="index.html" class="brand" aria-label="CarePlus Health home">
+          <img src="assets/img/logo.svg" alt="CarePlus Health" width="36" height="36" />
+          <span class="brand-text">CarePlus Health</span>
+        </a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+        <nav id="site-nav" class="site-nav" role="navigation" aria-label="Primary">
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Our Team</a></li>
+            <li><a class="accent" href="appointments.html">Appointments</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <header class="page-header">
+      <div class="container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> › Appointments</nav>
+        <h1 class="mt-0">Request an appointment</h1>
+        <p>Submit your request below. We will contact you to confirm the date and time.</p>
+      </div>
+    </header>
+
+    <main id="main" class="content">
+      <div class="container">
+        <div id="form-status" aria-live="polite" class="sr-only"></div>
+        <form data-form="appointment" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="firstName">First name</label>
+              <input id="firstName" name="firstName" autocomplete="given-name" required />
+              <div class="error" data-error-for="firstName"></div>
+            </div>
+            <div class="field">
+              <label for="lastName">Last name</label>
+              <input id="lastName" name="lastName" autocomplete="family-name" required />
+              <div class="error" data-error-for="lastName"></div>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+              <div class="error" data-error-for="email"></div>
+            </div>
+            <div class="field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" required />
+              <div class="error" data-error-for="phone"></div>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="preferredDate">Preferred date</label>
+              <input id="preferredDate" name="preferredDate" type="date" required />
+              <div class="error" data-error-for="preferredDate"></div>
+            </div>
+            <div class="field">
+              <label for="preferredTime">Preferred time</label>
+              <select id="preferredTime" name="preferredTime">
+                <option value="">Any</option>
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+              </select>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="visitType">Visit type</label>
+              <select id="visitType" name="visitType">
+                <option>Clinic visit</option>
+                <option>Telehealth</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="clinician">Preferred clinician</label>
+              <select id="clinician" name="clinician">
+                <option value="">No preference</option>
+                <option>Dr. Maya Thompson</option>
+                <option>Dr. Liam Carter</option>
+                <option>NP Ava Lee</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="reason">Reason for visit</label>
+            <textarea id="reason" name="reason" rows="4" required></textarea>
+            <div class="hint">Please avoid sharing sensitive information you prefer to discuss in person.</div>
+            <div class="error" data-error-for="reason"></div>
+          </div>
+          <div class="field">
+            <label><input type="checkbox" name="agree" required /> I agree to the <a href="privacy.html" class="link">privacy policy</a>.</label>
+            <div class="error" data-error-for="agree"></div>
+          </div>
+          <div>
+            <button class="btn btn-primary" type="submit">Submit request</button>
+          </div>
+        </form>
+
+        <section id="appointment-confirmation" class="card mt-16 sr-only" aria-live="polite">
+          <h2 class="mt-0">Request received</h2>
+          <p>Here are the details we received. We will contact you to confirm.</p>
+          <dl class="grid">
+            <div>
+              <dt>Name</dt>
+              <dd id="conf-name"></dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd id="conf-email"></dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd id="conf-phone"></dd>
+            </div>
+            <div>
+              <dt>Preferred date</dt>
+              <dd id="conf-date"></dd>
+            </div>
+            <div>
+              <dt>Preferred time</dt>
+              <dd id="conf-time"></dd>
+            </div>
+            <div>
+              <dt>Visit type</dt>
+              <dd id="conf-visit"></dd>
+            </div>
+            <div>
+              <dt>Clinician</dt>
+              <dd id="conf-clinician"></dd>
+            </div>
+            <div class="grid-col-span-2">
+              <dt>Reason</dt>
+              <dd id="conf-reason"></dd>
+            </div>
+          </dl>
+        </section>
+
+        <p class="mt-16">Prefer to call? <a class="link" href="tel:+15551239876">+1 (555) 123-9876</a></p>
+      </div>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <div class="container footer-grid">
+        <section aria-labelledby="footer-about">
+          <h3 id="footer-about" class="footer-title">CarePlus Health</h3>
+          <p>Navale Brg,Narhe,Pune,Maharastra 411041</p>
+          <p><a class="link" href="tel:+15551239876">+91 7249868942</a></p>
+          <p><a class="link" href="mailto:hello@careplus-health.example">hello@careplus-health.example</a></p>
+        </section>
+        <nav aria-labelledby="footer-nav" class="footer-nav">
+          <h3 id="footer-nav" class="footer-title">Navigation</h3>
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="doctors.html">Our Team</a></li>
+            <li><a href="appointments.html">Appointments</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="insurance.html">Insurance</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <section aria-labelledby="footer-hours">
+          <h3 id="footer-hours" class="footer-title">Hours</h3>
+          <p>Mon–Fri: 8:00 AM – 6:00 PM</p>
+          <p>Sat: 9:00 AM – 2:00 PM</p>
+          <p>Sun: Closed</p>
+        </section>
+      </div>
+      <div class="container footer-bottom">
+        <p class="small">© <span id="year"></span> CarePlus Health. All rights reserved.</p>
+        <div class="social" aria-label="Social media">
+          <a href="https://www.facebook.com/" target="_blank" aria-label="Facebook"><img src="assets/img/icons/facebook.svg" alt="" width="24" height="24" /></a>
+          <a href="https://www.instagram.com/" target="_blank" aria-label="Instagram"><img src="assets/img/icons/instagram.svg" alt="" width="24" height="24" /></a>
+          <a href="https://twitter.com/" target="_blank" aria-label="Twitter"><img src="assets/img/icons/twitter.svg" alt="" width="24" height="24" /></a>
+        </div>
+        <p class="small"><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+      </div>
+    </footer>
+
+    <script type="module" src="assets/js/main.js"></script>
+  </body>
+  </html>
+
+
